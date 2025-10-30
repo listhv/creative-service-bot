@@ -12,9 +12,6 @@ const token =
 // Jalankan bot dengan polling
 const bot = new TelegramBot(token, { polling: true });
 
-bot.on('message', (msg) => {
-    bot.sendMessage(msg.chat.id, 'Halo! Bot kamu sudah aktif di Railway 🚀');
-  });
 // =============================
 // Data Layanan
 // =============================
