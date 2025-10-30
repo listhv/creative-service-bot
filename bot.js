@@ -7,11 +7,14 @@ const TelegramBot = require("node-telegram-bot-api");
 
 // === MASUKKAN TOKEN TELEGRAM ANDA DI SINI ===
 const token =
-  process.env.TOKEN || "8203155643:AAE84V2TCj1pe_osicPg_1YRuFAoCr3tjaI";
+  process.env.BOT_TOKEN || "8203155643:AAE84V2TCj1pe_osicPg_1YRuFAoCr3tjaI";
 
 // Jalankan bot dengan polling
 const bot = new TelegramBot(token, { polling: true });
 
+bot.on('message', (msg) => {
+    bot.sendMessage(msg.chat.id, 'Halo! Bot kamu sudah aktif di Railway 🚀');
+  });
 // =============================
 // Data Layanan
 // =============================
